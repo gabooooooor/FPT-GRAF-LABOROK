@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FPT LAB 6.3/FPT LAB 6.3.vcxproj" />
+</Solution>
